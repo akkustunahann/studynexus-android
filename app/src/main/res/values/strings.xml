@@ -1,0 +1,153 @@
+<resources>
+  <string name="app_name">StudyNexus</string>
+  <string name="app_tagline">Weekly study plan</string>
+  <string name="week_plan">Week</string>
+  <string name="weekly_progress">Progress</string>
+  <string name="planned">Planned</string>
+  <string name="finished">Done</string>
+  <string name="minutes">Minutes</string>
+  <string name="progress_percentage">%1$d%%</string>
+  <string name="previous_week">‹</string>
+  <string name="next_week">›</string>
+  <string name="this_week">This week</string>
+  <string name="save_week">Save week</string>
+  <string name="saved_weeks">Saved weeks</string>
+  <string name="add_task">New task</string>
+  <string name="compact_view">Compact</string>
+  <string name="detailed_view">Detailed</string>
+  <string name="sort_due">Sort by due</string>
+  <string name="sort_default">Default sort</string>
+  <string name="all_courses">All courses</string>
+  <string name="filters">Filters</string>
+  <string name="filter_course">Course</string>
+  <string name="filter_status">Status</string>
+  <string name="filter_priority">Priority</string>
+  <string name="empty_week">No tasks match these filters.</string>
+  <string name="empty_week_none">No tasks this week. Tap New task to get started.</string>
+  <string name="insights">Insights</string>
+  <string name="discover">Templates</string>
+  <string name="nav_saved">Saved</string>
+  <string name="nav_insights">Insights</string>
+  <string name="nav_discover">Discover</string>
+  <string name="back">Back</string>
+  <string name="item_compact_meta">%1$s · %2$d min · %3$s</string>
+  <string name="item_day">%1$s</string>
+  <string name="minutes_value">%1$d min</string>
+  <string name="due_value">Due %1$s</string>
+  <string name="no_due_date">No due date</string>
+  <string name="status_done">Done</string>
+  <string name="status_open">Open</string>
+  <string name="type_study">Study</string>
+  <string name="type_assignment">Assignment</string>
+  <string name="type_exam">Exam</string>
+  <string name="priority_low">Low</string>
+  <string name="priority_medium">Medium</string>
+  <string name="priority_high">High</string>
+  <string name="mark_done">Mark done</string>
+  <string name="mark_open">Reopen</string>
+  <string name="task_completed">Task completed.</string>
+  <string name="task_reopened">Task reopened.</string>
+  <string name="task_deleted">Task deleted.</string>
+  <string name="undo">UNDO</string>
+  <string name="new_item">New study item</string>
+  <string name="edit_item">Edit study item</string>
+  <string name="course">Course</string>
+  <string name="topic">Topic / task</string>
+  <string name="duration">Duration in minutes</string>
+  <string name="note">Notes (optional)</string>
+  <string name="item_type">Type</string>
+  <string name="priority">Priority</string>
+  <string name="plan_day">Planned day</string>
+  <string name="due_date">Due date</string>
+  <string name="choose_date">Choose date</string>
+  <string name="clear_date">Clear</string>
+  <string name="save">Save</string>
+  <string name="save_item">Save item</string>
+  <string name="delete_item">Delete item</string>
+  <string name="delete">Delete</string>
+  <string name="cancel">Cancel</string>
+  <string name="confirm_delete_item">Are you sure you want to delete this study item?</string>
+  <string name="error_course">Enter a course name</string>
+  <string name="error_topic">Enter a task or topic</string>
+  <string name="error_duration">Duration must be between 1 and 1440 minutes</string>
+  <string name="item_saved">Study item saved</string>
+  <string name="save_week_title">Save this week</string>
+  <string name="default_week_name">Study week: %1$s</string>
+  <string name="saved_week_hint">Name your week</string>
+  <string name="week_saved">Week saved</string>
+  <string name="saved_week_count">%1$d saved weeks</string>
+  <string name="saved_weeks_description">Open a saved week or go back to this week.</string>
+  <string name="remove_saved_week">Remove saved week?</string>
+  <string name="remove_week_explanation">This only removes the bookmark. Your study items remain in the database.</string>
+  <string name="insights_title">Insights</string>
+  <string name="insights_subtitle">This week</string>
+  <string name="insights_progress">%1$d / %2$d tasks completed</string>
+  <string name="insights_minutes">%1$d / %2$d minutes completed</string>
+  <string name="chart_planned">Planned hours</string>
+  <string name="chart_completed">Completed hours</string>
+  <string name="upcoming_deadlines">Upcoming deadlines</string>
+  <string name="no_upcoming">No open deadlines this week.</string>
+  <string name="test_reminder">Test reminder notification</string>
+  <string name="worker_test_queued">Reminder check queued. Only open items due today/soon trigger a notification.</string>
+  <string name="notification_channel">Study reminders</string>
+  <string name="notification_title">StudyNexus</string>
+  <string name="notification_body">You have %1$d upcoming or unfinished study items.</string>
+  <string name="discover_title">Templates</string>
+  <string name="discover_subtitle">Week templates and study tips</string>
+  <string name="template_title">Week templates</string>
+  <string name="study_tips">Study tips</string>
+  <string name="fetch_catalog">Refresh templates</string>
+  <string name="offline_notice">Could not load templates. Your local plan still works.</string>
+  <string name="loading_catalog">Loading templates…</string>
+  <string name="catalog_online">Templates loaded.</string>
+  <string name="template_count">%1$d study items</string>
+  <string name="apply_template">Apply this template?</string>
+  <string name="apply_template_message">Add up to %1$d tasks to %2$s? Matching tasks will be skipped.</string>
+  <string name="add_items">Add items</string>
+  <string name="template_added">Template tasks added to this week.</string>
+  <string name="use_template">Use template</string>
+  <string-array name="item_types">
+    <item>Study session</item>
+    <item>Assignment</item>
+    <item>Exam</item>
+  </string-array>
+  <string-array name="priority_values">
+    <item>Low</item>
+    <item>Medium</item>
+    <item>High</item>
+  </string-array>
+  <string-array name="week_days">
+    <item>Monday</item>
+    <item>Tuesday</item>
+    <item>Wednesday</item>
+    <item>Thursday</item>
+    <item>Friday</item>
+    <item>Saturday</item>
+    <item>Sunday</item>
+  </string-array>
+  <string-array name="status_filter">
+    <item>All statuses</item>
+    <item>Open</item>
+    <item>Done</item>
+  </string-array>
+  <string-array name="priority_filter">
+    <item>All priorities</item>
+    <item>High</item>
+    <item>Medium</item>
+    <item>Low</item>
+  </string-array>
+  <string name="nav_planner">Planner</string>
+  <string name="my_tasks">My tasks</string>
+  <string name="empty_saved">No saved weeks yet.\nUse Save week in Planner to bookmark a plan.</string>
+  <string name="planned_time">Study time</string>
+  <string name="demo_tools">Reminder demo</string>
+  <string name="hours_minutes">%1$dh %2$dm</string>
+  <string name="stats_summary">%1$d%% complete  ·  %2$d remaining</string>
+  <string name="chart_header">Study hours by day</string>
+  <string name="filters_active">Filters (%1$d)</string>
+  <string name="prev_desc">Previous week</string>
+  <string name="next_desc">Next week</string>
+  <string name="duplicate_notice">No new tasks to add.</string>
+  <string name="weekly_title">Weekly progress</string>
+  <string name="show_tasks">Show tasks</string>
+</resources>

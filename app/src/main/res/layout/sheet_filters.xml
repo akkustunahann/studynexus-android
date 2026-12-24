@@ -1,0 +1,10 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/nx_paper" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/filters" android:textSize="20sp" android:textStyle="bold" android:textColor="@color/navy"/>
+    <Spinner android:id="@+id/spinCourse" android:layout_width="match_parent" android:layout_height="48dp" android:contentDescription="@string/filter_course" android:layout_weight="0"/>
+    <Spinner android:id="@+id/spinStatus" android:layout_width="match_parent" android:layout_weight="0" android:layout_height="48dp" android:contentDescription="@string/filter_status"/>
+    <Spinner android:id="@+id/spinPriority" android:layout_width="match_parent" android:layout_weight="0" android:layout_height="48dp" android:contentDescription="@string/filter_priority"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnSort" style="@style/Widget.StudyNexus.Text" android:layout_width="match_parent" android:layout_height="48dp" android:insetTop="0dp" android:insetBottom="0dp" android:text="@string/sort_due" android:textSize="13sp" android:layout_weight="0"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnShowTasks" style="@style/Widget.StudyNexus.Button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/show_tasks"/>
+  </LinearLayout>
+</ScrollView>

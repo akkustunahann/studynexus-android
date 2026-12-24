@@ -1,0 +1,10 @@
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp" app:cardCornerRadius="16dp" app:cardElevation="0dp" app:cardBackgroundColor="@color/surface" app:strokeColor="@color/outline" app:strokeWidth="1dp">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="64dp" android:padding="10dp" android:orientation="horizontal" android:gravity="center_vertical">
+    <TextView android:id="@+id/tvCompactDay" android:layout_width="44dp" android:layout_height="wrap_content" android:textColor="@color/royal" android:textSize="13sp"/>
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+      <TextView android:id="@+id/tvCompactTopic" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/navy" android:textSize="15sp" android:maxLines="2"/>
+      <TextView android:id="@+id/tvCompactMeta" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/muted" android:textSize="12sp" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/ivCompactCheck" android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:src="@drawable/ic_circle" android:contentDescription="@string/mark_done"/>
+  </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

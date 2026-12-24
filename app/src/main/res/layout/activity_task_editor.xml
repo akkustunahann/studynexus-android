@@ -1,0 +1,43 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:fitsSystemWindows="true" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/background">
+  <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="12dp" android:paddingBottom="8dp">
+      <androidx.appcompat.widget.AppCompatImageButton android:layout_width="48dp" android:layout_height="48dp" android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/nx_back" android:contentDescription="@string/back" android:id="@+id/btnBack"/>
+      <TextView android:id="@+id/tvFormTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/new_item" android:textColor="@color/navy" android:textStyle="bold" android:textSize="22sp" android:layout_marginTop="4dp" android:layout_marginBottom="10dp"/>
+      <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilCourse" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/course">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/etCourse" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true"/>
+      </com.google.android.material.textfield.TextInputLayout>
+      <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilTopic" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/topic" android:layout_marginTop="8dp">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/etTopic" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true"/>
+      </com.google.android.material.textfield.TextInputLayout>
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center_vertical">
+        <TextView android:layout_width="72dp" android:layout_height="wrap_content" android:text="@string/item_type" android:textColor="@color/navy"/>
+        <Spinner android:id="@+id/spinType" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp"/>
+      </LinearLayout>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/priority" android:textColor="@color/navy" android:layout_marginTop="4dp"/>
+      <com.google.android.material.chip.ChipGroup android:id="@+id/priorityChips" android:layout_width="match_parent" android:layout_height="wrap_content" app:singleSelection="true" app:selectionRequired="true">
+        <com.google.android.material.chip.Chip android:id="@+id/chipLow" style="@style/Widget.MaterialComponents.Chip.Choice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/priority_low" android:checkable="true"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipMedium" style="@style/Widget.MaterialComponents.Chip.Choice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/priority_medium" android:checkable="true"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipHigh" style="@style/Widget.MaterialComponents.Chip.Choice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/priority_high" android:checkable="true"/>
+      </com.google.android.material.chip.ChipGroup>
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:layout_width="72dp" android:layout_height="wrap_content" android:text="@string/plan_day" android:textColor="@color/navy"/>
+        <Spinner android:id="@+id/spinDay" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp"/>
+      </LinearLayout>
+      <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilDuration" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/duration" android:layout_marginTop="8dp">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/etDuration" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number"/>
+      </com.google.android.material.textfield.TextInputLayout>
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center_vertical">
+        <TextView android:id="@+id/tvDueDate" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/no_due_date" android:textColor="@color/muted"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnChooseDue" style="@style/Widget.StudyNexus.Text" android:layout_width="wrap_content" android:layout_height="48dp" android:text="@string/choose_date"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnClearDue" style="@style/Widget.StudyNexus.Text" android:layout_width="wrap_content" android:layout_height="48dp" android:text="@string/clear_date"/>
+      </LinearLayout>
+      <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/note" android:layout_marginTop="8dp">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/etNote" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:minLines="2" android:inputType="textMultiLine"/>
+      </com.google.android.material.textfield.TextInputLayout>
+    </LinearLayout>
+  </ScrollView>
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingBottom="12dp" android:background="@color/background">
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnSave" style="@style/Widget.StudyNexus.Button" android:layout_width="match_parent" android:layout_height="48dp" android:text="@string/save_item"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnDelete" style="@style/Widget.StudyNexus.Text" android:layout_width="match_parent" android:layout_height="48dp" android:text="@string/delete_item" android:textColor="@color/red"/>
+  </LinearLayout>
+</LinearLayout>

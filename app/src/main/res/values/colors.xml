@@ -1,0 +1,14 @@
+<resources>
+    <color name="navy">#192653</color>
+    <color name="royal">#5269DF</color>
+    <color name="royal_dark">#384BB4</color>
+    <color name="background">#F6F8FE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="muted">#6D7692</color>
+    <color name="light_blue">#ECF0FD</color>
+    <color name="green">#1E976F</color>
+    <color name="orange">#E58B4D</color>
+    <color name="red">#C65969</color>
+    <color name="white">#FFFFFF</color>
+    <color name="outline">#D8DEF1</color>
+</resources>

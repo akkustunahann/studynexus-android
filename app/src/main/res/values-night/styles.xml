@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.StudyNexus" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/royal</item>
+        <item name="colorPrimaryVariant">@color/royal_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/green</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>
